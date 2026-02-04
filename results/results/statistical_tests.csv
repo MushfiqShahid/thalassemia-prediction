@@ -1,0 +1,2 @@
+Model,Mean Score,Std,Mean Difference,Effect Size (Cohen's d),t-test p-value,Wilcoxon p-value,t-test Significant,Bonferroni Significant
+Multi-Task Transformer,0.954,0.009895706,-0.0455,-6.499171077,0.000747256,0.0625,TRUE,TRUE
